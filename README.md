@@ -17,7 +17,7 @@ It is also listed in the official MCP Registry as `com.mypetdance/templates`.
 |---|---|---|
 | `search_templates` | Search templates by meme name, alias or keyword. Each result has the page link, how many photos to upload, lengths and credit prices. Empty query lists everything. | `query`, `limit`, `offset` |
 | `get_template` | Full details of one template by slug (e.g. `cat-riding-surron-ai`), id or page URL, including its guide pages. | `slug` |
-| `get_pricing` | Credit packs and prices in US dollars. | none |
+| `get_pricing` | Credit packs and prices in US dollars. During a limited-time bonus (e.g. Christmas) each pack also shows its bonus credits and the end date. | none |
 
 ## Connect
 
